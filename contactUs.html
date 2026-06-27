@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="utf-8" />
+    <title> Metukim contact us</title>
+    <link rel="icon" type="image/png" href="images/logo2.png">
+    <meta name="description" content="הכירו את יונתן ושחר ואת הסטודיו שלהם לאפיית עוגות וקינוחים איכותיים. המסע לפריז, גילוי התשוקה לאפייה והחזון להביא את החוויה הצרפתית לישראל." />
+    <meta name="keywords" content="bakery, Metukim, pastry, sweets, אודות, קונדיטוריה, מקרונים, אפייה, יונתן, שחר" />
+    <meta name="author" content="Shahar Altman & Yonatan" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+
+    <link rel="stylesheet" href="https://unpkg.com/purecss@1.0.1/build/pure-min.css" integrity="sha384-oAOxQR6DkCoMliIh8yFnu25d7Eq/PHS21PClpwjOTeU2jRSq11vu66rf90/cZr47" crossorigin="anonymous">
+    <link href="styles/contactStyle.css" rel="stylesheet" />
+    <link href="styles/homeStyle.css" rel="stylesheet" />
+    
+    <script src="jScripts/jquery-1.12.0.min.js"></script>
+    <script src="jScripts/JavaScript.js" type="text/javascript"></script>
+</head>
+<body>
+<div id="container">
+
+    <header>
+        <section>
+            <nav class="mainNav">
+                <a href="index.html" class="navLogo">
+                    <img src="images/logo2.png" alt="logo">
+                </a>
+
+                <ul class="navBar">
+                    <li><a href="index.html">דף הבית</a></li>
+                    <li><a href="#noLink" class="noLink">מתכונים בקלות</a>
+                        <ul class="innerNav">
+                            <li><a href="#noLink" class="noLink">עוגת שוקולד</a></li>
+                            <li><a href="#noLink" class="noLink">עוגת תפוזים</a></li>
+                            <li><a href="#noLink" class="noLink">עוגת קפה</a></li>
+                            <li><a href="#noLink" class="noLink">עוגת גבינה קלאסית</a></li>
+                            <li><a href="#noLink" class="noLink">פאי לימון מיוחד</a></li>
+                            <li><a href="applePie.html">פאי תפוחים כפרי</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="order.html">יצירת הזמנה</a></li>
+                    <li><a href="nolink" class="noLink">אודות</a>
+                        <ul class="innerNav">
+                            <li><a href="about.html">קצת עלינו</a></li>
+                            <li><a href="sitemap.html">מפת אתר</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="contactUs.html">צור קשר</a></li>
+                </ul>
+                <div class="navSpacer"></div>
+            </nav>
+        </section>
+
+
+        <nav class="breadcrumbs">
+            <ol>
+                <li><a href="index.html">דף הבית</a></li>
+                <li>צור קשר</li>
+            </ol>
+        </nav>
+        
+        <section>
+        <div>
+            <h1>צור קשר</h1>
+            <h2>התענגת? רוצה לפנות אלינו?</h2>
+        </div>
+    </section>
+</header>
+
+    <section>
+        <div>
+            <p>נשמח שתפנו אלינו לכל שאלה ובקשה, וניתן לכם את המענה בהקדם האפשרי.</p>
+        </div>
+    </section>
+<section class="contact-section">
+    <div id="form">
+        <form id="contact">
+
+            <div class="form-group">
+                <label for="name">שם מלא</label>
+                <input type="text" id="name" name="name" placeholder="שם מלא">
+            </div>
+
+            <div class="form-group">
+                <label for="email">מייל</label>
+                <input type="email" id="email" name="email" placeholder="מייל">
+            </div>
+
+            <div class="form-group">
+                <label for="phone">טלפון</label>
+
+                <div class="phone-row">
+                    <select class="phone-prefix" name="phonePrefix">
+                        <option value="" disabled selected>בחר</option>
+                        <option value="050">050</option>
+                        <option value="051">051</option>
+                        <option value="052">052</option>
+                        <option value="053">053</option>
+                        <option value="054">054</option>
+                        <option value="055">055</option>
+                        <option value="058">058</option>
+                    </select>
+
+                    <input type="text" id="phone" name="phone" class="phone-number" placeholder="טלפון">
+                </div>
+            </div>
+
+            <div class="gender-group">
+                <label>מגדר</label>
+
+                <div class="radio-row">
+                    <label>
+                        <input type="radio" name="gender" value="male">
+                        גבר
+                    </label>
+
+                    <label>
+                        <input type="radio" name="gender" value="female">
+                        אישה
+                    </label>
+
+                    <label>
+                        <input type="radio" name="gender" value="other">
+                        אחר
+                    </label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="message">הודעה</label>
+                <textarea id="message" name="message" placeholder="כתבו לנו הודעה"></textarea>
+            </div>
+
+            <div class="checkbox-group">
+
+                <label class="check-row">
+                    <input type="checkbox" id="newsletter" name="newsletter">
+                    <span>הרשם לניוזלטר שלנו</span>
+                </label>
+
+                <label class="check-row">
+                    <input type="checkbox" id="takanon" name="takanon" required>
+                    <span>
+                        אני מאשר/ת את
+                        <a href="https://rooks.co.il/web-development/site-regulations-example/" target="_blank" rel="noopener noreferrer">
+                            תקנון האתר
+                        </a>
+                    </span>
+                </label>
+
+            </div>
+
+            <input type="submit" value="שלח" id="submit">
+
+        </form>
+    </div>
+</section>
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="images/logo2.png" alt="מתוקים" height="50">
+                <p>בית לאפייה וקונדיטוריה עם מתכונים מתוקים וקלים להכנה.</p>
+            </div>
+
+            <div class="footer-column">
+                <h4>ניווט באתר</h4>
+                <ul>
+                    <li><a href="index.html">דף הבית</a></li>
+                    <li><a href="order.html">יצירת הזמנה</a></li>
+                    <li><a href="about.html">אודות</a></li>
+                    <li><a href="contactUs.html">צור קשר</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>מתכונים בקלות</h4>
+                <ul>
+                    <li><a href="#noLink" class="noLink">עוגת שוקולד</a></li>
+                    <li><a href="#noLink" class="noLink">עוגת תפוזים</a></li>
+                    <li><a href="#noLink" class="noLink">עוגת קפה</a></li>
+                    <li><a href="#noLink" class="noLink">עוגת גבינה קלאסית</a></li>
+                    <li><a href="#noLink" class="noLink">פאי לימון מיוחד</a></li>
+                    <li><a href="applePie.html">פאי תפוחים כפרי</a></li>
+
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>מידע נוסף</h4>
+                <ul>
+                    <li><a href="about.html">קצת עלינו</a></li>
+                    <li><a href="sitemap.html">מפת אתר</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 מתוקים | כל הזכויות שמורות</p>
+        </div>
+    </footer>
+
+</div>
+</body>
+</html>

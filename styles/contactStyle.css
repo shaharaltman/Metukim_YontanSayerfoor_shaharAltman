@@ -1,0 +1,210 @@
+#contact select {
+    border: 2px solid #FFABA9;
+    border-radius: 12px;
+    padding: 10px 12px;
+    font-size: 16px;
+    font-family: "Varela Round", sans-serif;
+    color: #79371D;
+    background-color: white;
+}
+
+.contact-section {
+    padding: 50px 20px;
+    font-family: "Varela Round", sans-serif;
+}
+
+#form {
+    max-width: 520px;
+    margin: 0 auto;
+}
+
+#contact {
+    background-color: #F5CB99;
+    border-radius: 24px;
+    padding: 30px;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.25);
+
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+#contact label {
+    color: #79371D;
+    font-weight: bold;
+    font-size: 16px;
+    text-align: right;
+}
+
+#contact input[type="text"],
+#contact input[type="email"],
+#contact select,
+#contact textarea {
+    box-sizing: border-box;
+    border: 2px solid #FFABA9;
+    border-radius: 12px;
+    padding: 10px 12px;
+
+    font-size: 16px;
+    font-family: "Varela Round", sans-serif;
+    color: #79371D;
+    background-color: white;
+}
+
+#contact input[type="text"],
+#contact input[type="email"],
+#contact textarea {
+    width: 100%;
+}
+
+#contact input:focus,
+#contact select:focus,
+#contact textarea:focus {
+    outline: none;
+    border-color: #F68578;
+    box-shadow: 0 0 0 3px rgba(246, 133, 120, 0.25);
+}
+
+.phone-row {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+}
+
+#contact .phone-row .phone-prefix {
+    
+    width: 95px;
+}
+
+#contact .phone-row .phone-number {
+    flex: 1;
+    width: auto;
+    min-width: 0;
+}
+
+.gender-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.radio-row {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+
+    border: 2px solid #FFABA9;
+    border-radius: 12px;
+    padding: 12px;
+    background-color: white;
+}
+
+.radio-row label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    color: #79371D;
+    font-weight: normal;
+}
+
+#contact .radio-row input[type="radio"] {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+}
+
+#message {
+    min-height: 100px;
+    resize: vertical;
+}
+
+
+.checkbox-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.check-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    color: #79371D;
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+#contact .check-row input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    flex: 0 0 auto;
+}
+
+.check-row a {
+    color: #79371D;
+    font-weight: bold;
+}
+
+.check-row a:hover {
+    color: #F68578;
+}
+
+#submit {
+    width: 100%;
+    background-color: #79371D;
+    color: white;
+    border: none;
+    border-radius: 14px;
+    padding: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#submit:hover {
+    background-color: #F68578;
+    transform: translateY(-3px);
+}
+.breadcrumbs {
+    direction: rtl;
+    font-family: "Varela Round", sans-serif;
+    margin: 15px 40px;
+    color: #79371D;
+}
+
+.breadcrumbs ol {
+    list-style: none;
+    display: flex;
+    padding: 0;
+    margin: 0;
+}
+
+.breadcrumbs li {
+    font-size: 14px;
+}
+
+.breadcrumbs ol li + li::before {
+    content: "/";
+    color: #79371D ;
+    margin: 0 8px;
+}
+
+.breadcrumbs a {
+    text-decoration: none;
+    color: #79371D;
+    font-weight: bold;
+}
+
+.breadcrumbs a:hover {
+    color: #BCC86F;
+}

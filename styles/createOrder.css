@@ -1,0 +1,219 @@
+form {
+    max-width: 600px;
+    margin: auto;
+    background-color: #FFABA9;
+    border-radius: 24px;
+    padding: 24px;
+    color: #79371D;
+    font-family: "Varela Round", sans-serif;
+    font-size: 14px;
+    font-weight: normal;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.35);
+}
+
+input[type=text], textarea {
+    border-radius: 20px;
+    border-width: 3px;
+    border-color: #b9794a;
+}
+
+textarea {
+    resize: vertical;
+    height: 100px;
+}
+
+.orderForm {
+    background-color: #F5CB99;
+    border: 2px solid #F68578;
+    border-radius: 18px;
+    padding: 18px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.radioCake, .toppings {
+    display: grid;
+    margin: 0;
+    padding: 0;
+}
+
+h3 {
+    margin: 0 0 10px 0;
+    color: #79371D;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.orderCheckbox div {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.orderLayout {
+    display: flex;
+    gap: 20px;
+    align-items: stretch;
+    justify-content: center;
+    width: 100%;
+}
+
+h2 {
+    font-weight: normal;
+    font-size: 30px;
+}
+
+.rightColumn {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 35%;
+}
+
+.customerDetails {
+    width: 65%;
+}
+
+/* ==========================================================================
+   שורות תמונות מופרדות (שורה לעוגות ושורה לתוספות)
+   ========================================================================== */
+
+.formPhotos {
+    width: 100%;
+    margin: 25px 0 10px 0;
+    display: flex;
+    flex-direction: column;     /* מסדר את השורות זו תחת זו */
+    gap: 15px;                  /* מרווח קבוע בין שורת העוגות לשורת התוספות */
+}
+
+/* הגדרה משותפת לשתי השורות - מכריחה כל קבוצה להישאר בקו אחד אופקי וממורכז */
+.cakePhotosContainer, .toppingPhotosContainer {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;          /* מונע מהתמונות לרדת שורה בתוך הקבוצה */
+    justify-content: center;    /* ממרכז את השורה לאמצע הטופס */
+    align-items: center;
+    gap: 12px;                  /* רווח אחיד בין התמונות */
+    width: 100%;
+}
+
+/* עיצוב התמונות עצמן (הגדלנו אותן חזרה ל-100px כי עכשיו יש מקום) */
+.formPhotos img {
+    width: 100px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 14px;
+    border: 3px solid transparent;
+    opacity: 0.6;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+/* העיצוב המיוחד לתמונה שנבחרה ומסומנת בטופס */
+.formPhotos img.selected-img {
+    border-color: #B9794A;
+    opacity: 1;
+    transform: scale(1.08);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* ========================================================================== */
+
+.summary {
+    resize: vertical;
+    display: flex;
+    background-color: #d15c51;
+    border-radius: 10px;
+    border-width: 5px;
+    border-color: #b9794a;
+}
+
+#orderSummary {
+    content: "hello world";
+    color: white;
+}
+/* מצב ברירת מחדל - כפתור חסום ולא לחיץ */
+#submit {
+    color: white;
+    background-color: #d15c51;
+    opacity: 0.4;             /* חצי שקוף ומשדר חסימה */
+    cursor: not-allowed;      /* משנה את סמן העכבר לאייקון של "אין כניסה" */
+    transition: all 0.3s ease;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 20px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* מצב אוטומטי - כשהכפתור הופך לפעיל (ברגע שמסירים את ה-disabled) */
+#submit:not([disabled]) {
+    opacity: 1;               /* צבע מלא ובולט */
+    cursor: pointer;          /* העכבר הופך ליד לחיצה */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* אפקט ריחוף עדין רק כשהכפתור כבר פעיל */
+#submit:not([disabled]):hover {
+    background-color: #b34a40;
+    transform: translateY(-1px);
+}
+/* הרקע הכהה שמכסה את כל המסך */
+.modal-backdrop {
+    display: none; /* מוסתר בהתחלה */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6); /* רקע כהה שקוף */
+    z-index: 9999; /* מוודא שזה מופיע מעל הכל */
+    justify-content: center;
+    align-items: center;
+}
+
+/* קופסת התוכן הלבנה/כהה במרכז */
+.modal-content {
+    background-color: #333333; /* צבע כהה כמו בדוגמה ששלחת */
+    color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 450px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    font-family: "Varela Round", sans-serif;
+    direction: rtl;
+}
+
+.modal-title {
+    margin-top: 0;
+    font-size: 28px;
+    border-bottom: 2px solid #F68578;
+    padding-bottom: 10px;
+    color: #F5CB99;
+}
+
+.modal-body {
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 20px 0;
+}
+
+/* כפתור הסגירה בתחתית המודאל */
+.modal-close-btn {
+    background-color: #F68578;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    font-weight: bold;
+}
+
+.modal-close-btn:hover {
+    background-color: #d15c51;
+}

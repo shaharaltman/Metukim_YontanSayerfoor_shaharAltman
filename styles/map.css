@@ -1,0 +1,380 @@
+@import url('https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Delius&family=Varela+Round&display=swap');
+
+body {
+    direction: rtl;
+    background-image: linear-gradient(-60deg, #F68578, #b9794a);
+    color: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+/* ניווט */
+.mainNav {
+    display: flex;
+    align-items: center;
+    background-color: #BCC86F;
+    border-bottom: 5px solid #F68578;
+    padding: 10px 30px;
+    font-family: "Varela Round", sans-serif;
+}
+
+.navLogo {
+    width: 150px;
+}
+
+.navLogo img {
+    height: 50px;
+    background-color: white;
+    border-radius: 12px;
+    padding: 4px 10px;
+}
+
+.navSpacer {
+    width: 150px;
+}
+
+.navBar {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    flex: 1;
+    margin: 0;
+    padding: 0;
+}
+
+.navBar > li {
+    position: relative;
+}
+
+.navBar a {
+    text-decoration: none;
+    color: #79371D;
+    font-size: 18px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.navBar a:hover {
+    color: #F68578;
+}
+
+.innerNav {
+    list-style: none;
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    margin: 0;
+    padding: 10px 0;
+    min-width: 170px;
+    background-color: #F5CB99;
+    border-radius: 10px;
+    z-index: 100;
+}
+
+.innerNav li a {
+    display: block;
+    padding: 10px 15px;
+    color: #79371D;
+}
+
+.innerNav li a:hover {
+    background-color: #FFABA9;
+    color: #79371D;
+}
+
+.navBar > li:hover > .innerNav {
+    display: block;
+}
+
+/* קישורים לא פעילים */
+.noLink {
+    cursor: not-allowed;
+}
+
+/* אזור מפת אתר */
+.map-main {
+    padding: 40px 20px;
+    max-width: 1100px;
+    margin: auto;
+    font-family: "Varela Round", sans-serif;
+    direction: rtl;
+}
+
+.map-title {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.map-title h1 {
+    color: #79371D;
+    border-bottom: 2px solid #F68578;
+    padding-bottom: 10px;
+    display: inline-block;
+    font-family: 'Amatic SC', cursive;
+    font-size: 64px;
+    font-weight: bold;
+    margin: 0 0 20px;
+}
+
+.map-title p {
+    font-size: 32px;
+    font-weight: bold;
+    color: #79371D;
+    margin: 20px 0 0;
+    font-family: 'Amatic SC', cursive;
+    line-height: 1.3;
+}
+
+.map-box {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 35px 45px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* רשימה היררכית */
+.site-map {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    color: #79371D;
+    font-size: 21px;
+    line-height: 1.9;
+}
+
+.site-map > li {
+    margin-bottom: 22px;
+    padding-bottom: 16px;
+    border-bottom: 2px solid #BCC86F;
+}
+
+.site-map > li:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.site-map ul {
+    margin: 8px 25px 0 0;
+    padding-right: 22px;
+    color: #555;
+    font-size: 17px;
+    list-style-type: circle;
+}
+
+.site-map ul ul {
+    list-style-type: square;
+    font-size: 15px;
+    margin-top: 4px;
+}
+
+.site-map li {
+    color: #555;
+}
+
+.site-map > li > a,
+.map-category {
+    color: #79371D;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 22px;
+}
+
+.site-map a {
+    color: #555;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.site-map a:hover {
+    color: #F68578;
+}
+
+.active-page {
+    color: #F68578 !important;
+}
+
+/* פוטר */
+.site-footer {
+    direction: rtl;
+    background-color: #BCC86F;
+    padding: 25px 40px 15px;
+    border-top: 5px solid #F68578;
+    font-family: "Varela Round", sans-serif;
+    margin-top: 40px;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-logo {
+    max-width: 300px;
+}
+
+.footer-logo img {
+    height: 55px;
+    background-color: white;
+    padding: 5px 10px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
+    margin-bottom: 12px;
+}
+
+.footer-logo p {
+    color: #79371D;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+    font-weight: bold;
+    text-align: right;
+    font-family: "Varela Round", sans-serif;
+}
+
+.footer-column h4 {
+    color: #d15c51;
+    font-size: 18px;
+    margin-bottom: 12px;
+    font-weight: bold;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-column li {
+    margin-bottom: 8px;
+}
+
+.footer-column a {
+    text-decoration: none;
+    color: #79371D;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.footer-column a:hover {
+    color: #F68578;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 12px;
+    border-top: 1px solid rgba(121, 55, 29, 0.3);
+}
+
+.footer-bottom p {
+    color: #79371D;
+    margin: 0;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+    font-family: "Varela Round", sans-serif;
+}
+
+/* מובייל */
+@media (max-width: 768px) {
+    .mainNav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navLogo,
+    .navSpacer {
+        width: auto;
+    }
+
+    .navBar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .innerNav {
+        position: static;
+        margin-top: 10px;
+    }
+
+    .map-main {
+        padding: 30px 15px;
+    }
+
+    .map-title h1 {
+        font-size: 54px;
+    }
+
+    .map-title p {
+        font-size: 26px;
+    }
+
+    .map-box {
+        padding: 25px 22px;
+    }
+
+    .site-map {
+        font-size: 18px;
+    }
+
+    .site-map > li > a,
+    .map-category {
+        font-size: 20px;
+    }
+
+    .site-map ul {
+        font-size: 16px;
+        margin-right: 15px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-logo p {
+        text-align: center;
+    }
+}
+.breadcrumbs {
+    direction: rtl;
+    font-family: "Varela Round", sans-serif;
+    margin: 15px 40px;
+    color: #79371D;
+}
+
+.breadcrumbs ol {
+    list-style: none;
+    display: flex;
+    padding: 0;
+    margin: 0;
+}
+
+.breadcrumbs li {
+    font-size: 14px;
+}
+
+.breadcrumbs ol li + li::before {
+    content: "/";
+    color: #79371D ;
+    margin: 0 8px;
+}
+
+.breadcrumbs a {
+    text-decoration: none;
+    color: #79371D;
+    font-weight: bold;
+}
+
+.breadcrumbs a:hover {
+    color: #BCC86F;
+}

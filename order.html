@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="utf-8" />
+    <title> Metukim order</title>
+    <link rel="icon" type="image/png" href="images/logo2.png">
+    <meta name="description" content="הכירו את יונתן ושחר ואת הסטודיו שלהם לאפיית עוגות וקינוחים איכותיים. המסע לפריז, גילוי התשוקה לאפייה והחזון להביא את החוויה הצרפתית לישראל." />
+    <meta name="keywords" content="bakery, Metukim, pastry, sweets, אודות, קונדיטוריה, מקרונים, אפייה, יונתן, שחר" />
+    <meta name="author" content="Shahar Altman & Yonatan" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+
+    <link rel="stylesheet" href="https://unpkg.com/purecss@1.0.1/build/pure-min.css" integrity="sha384-oAOxQR6DkCoMliIh8yFnu25d7Eq/PHS21PClpwjOTeU2jRSq11vu66rf90/cZr47" crossorigin="anonymous">
+    <link href="styles/createOrder.css" rel="stylesheet" />
+    <link href="styles/homeStyle.css" rel="stylesheet" />
+
+    <script src="jScripts/jquery-1.12.0.min.js"></script>
+    <script src="jScripts/order.js" type="text/javascript"></script>
+</head>
+<body>
+<div id="container">
+
+    <header>
+        <section>
+            <nav class="mainNav">
+                <a href="index.html" class="navLogo">
+                    <img src="images/logo2.png" alt="logo">
+                </a>
+
+                <ul class="navBar">
+                    <li><a href="index.html">דף הבית</a></li>
+                    <li><a href="#noLink" class="noLink">מתכונים בקלות</a>
+                        <ul class="innerNav">
+                            <li><a href="#noLink" class="noLink">עוגת שוקולד</a></li>
+                            <li><a href="#noLink" class="noLink">עוגת תפוזים</a></li>
+                            <li><a href="#noLink" class="noLink">עוגת קפה</a></li>
+                            <li><a href="#noLink" class="noLink">עוגת גבינה קלאסית</a></li>
+                            <li><a href="#noLink" class="noLink">פאי לימון מיוחד</a></li>
+                            <li><a href="applePie.html">פאי תפוחים כפרי</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="order.html">יצירת הזמנה</a></li>
+                    <li><a href="nolink" class="noLink">אודות</a>
+                        <ul class="innerNav">
+                            <li><a href="about.html">קצת עלינו</a></li>
+                            <li><a href="sitemap.html">מפת אתר</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="contactUs.html">צור קשר</a></li>
+                </ul>
+                <div class="navSpacer"></div>
+            </nav>
+        </section>
+    </header>
+
+<nav class="breadcrumbs">
+    <ol>
+        <li><a href="index.html">דף הבית</a></li>
+        <li>יצירת הזמנה</li>
+    </ol>
+</nav>
+
+
+<section>
+    <h1>יצירת הזמנה</h1>
+    <h2>כאן תוכלו לבצע הזמנה. מלאו את הטופס ולחצו על "בצע הזמנה".</h2>
+</section>
+<section>
+    <div>
+        <form>
+            <div class="orderLayout">
+                <div class="rightColumn">
+                <div class="orderForm">
+                    <h3>בחר עוגה</h3>
+                    
+                    <div class="radioCake">
+                        <label>
+                            <input type="radio" name="cakeType" value="chocolate" onchange="cakeSelected('chocolate')">
+                            שוקולד
+                        </label>
+    
+                        <label>
+                            <input type="radio" name="cakeType" value="orange" onchange="cakeSelected('orange')">
+                            תפוזים
+                        </label>
+    
+                        <label>
+                            <input type="radio" name="cakeType" value="cheese" onchange="cakeSelected('cheese')">
+                            גבינה
+                        </label>
+                        
+                        <label>
+                            <input type="radio" name="cakeType" value="lemonPie" onchange="cakeSelected('lemonPie')">
+                            פאי לימון
+                        </label>
+                        
+                        <label>
+                            <input type="radio" name="cakeType" value="applePie" onchange="cakeSelected('applePie')">
+                            פאי תפוחים
+                        </label>
+                    </div>
+                </div>
+            
+            
+            <div class="orderForm">
+                <div class="toppings">
+                    <h3>תוספות מעל</h3>
+                    <div>
+                        <input type = "checkbox" name="strawberry" id="strawberry" onchange="toppingSelected('strawberry')">
+                        <label>תותים</label>
+                        
+                    </div>
+                    
+                    <div>
+                        <input type = "checkbox" name="oreo" id="oreo" onchange="toppingSelected('oreo')">
+                        <label>אוראו</label>
+                        
+                    </div>
+                    
+                    <div>
+                        <input type = "checkbox" name="chocolateSyrup" id="chocolateSyrup" onchange="toppingSelected('chocolateSyrup')">
+                        <label>סירופ שוקולד</label>
+                        
+                    </div>
+                    
+                    <div>
+                        <input type = "checkbox" name="berries" id="berries" onchange="toppingSelected('berries')">
+                        <label>פירות יער</label>
+                        
+                    </div>
+                    <div>
+                        <input type = "checkbox" name="sprinkles" id="sprinkles" onchange="toppingSelected('sprinkles')">
+                        <label>פצפוצים </label>
+                    </div>
+                    
+                </div>
+            </div>
+                </div>
+                <div class="orderForm">
+                    <div class = "customerDetails">
+                        <h3>פרטי לקוח</h3>
+                        <div>
+                            <label for="customerName">שם לקוח </label>
+                            <input type="text" id="customerName" oninput="checkForm()">
+                        </div>
+
+                        <div>
+                            <label for="phone">טלפון</label>
+                            <input type="text" id="phone" oninput="checkForm()">
+                        </div>
+
+                        <div>
+                            <label for="address">כתובת למשלוח</label>
+                            <input type="text" id="address" oninput="checkForm()">
+                        </div>
+                        <div>
+                            <label for="notes">הערות להזמנה </label>
+                            <textarea  id="notes" name = "notes"></textarea>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <div class="formPhotos">
+                <div class="cakePhotosContainer">
+                    <img src="https://cdn.pixabay.com/photo/2015/02/13/21/21/sacher-cake-635773_1280.jpg" alt="chocolateCake" id="img-chocolate">
+                    <img src="https://cdn.pixabay.com/photo/2014/02/09/13/22/cake-262780_1280.jpg" alt="orangeCake" id="img-orange">
+                    <img src="https://cdn.pixabay.com/photo/2022/08/18/06/45/cake-7394060_1280.jpg" alt="cheeseCake" id="img-cheese">
+                    <img src="https://img.mako.co.il/2022/10/26/lemon_tart_autoOrient_i.jpg"  alt="lemonPie" id="img-lemonPie">
+                    <img src="https://i.pinimg.com/736x/96/98/90/96989015608ad8ba122b8cd1b664b699.jpg" alt="applePie" id="img-applePie">
+                </div>
+
+                <div class="toppingPhotosContainer">
+                    <img src="https://cdn.pixabay.com/photo/2022/05/27/10/35/strawberry-7224875_1280.jpg" alt="strawberry" id="img-strawberry">
+                    <img src="https://cdn.pixabay.com/photo/2017/04/04/16/38/cake-2201857_1280.jpg" alt="Oreos" id="img-oreo">
+                    <img src="https://cdn.pixabay.com/photo/2026/03/19/04/31/04-31-28-684_1280.jpg" alt="chocolate syrup" id="img-chocolateSyrup">
+                    <img src="https://cdn.pixabay.com/photo/2022/08/13/11/55/fruits-7383471_1280.jpg" alt="berries" id="img-berries">
+                    <img src="https://cdn.pixabay.com/photo/2020/07/14/12/42/sprinkles-5404045_1280.jpg" alt="sprinkles" id="img-sprinkles">
+                </div>
+            </div>
+            <div class="submitForm" style="display: flex; justify-content: center; width: 100%;">
+                <input type="button" id="submit" onclick="submitOrder()" value="בצע הזמנה" disabled>
+            </div>
+            
+        </form>
+    </div>
+</section>
+<div id="orderModal" class="modal-backdrop">
+    <div class="modal-content">
+        <h2 class="modal-title">סיכום הזמנה</h2>
+        <div id="modalText" class="modal-body"></div>
+        <button onclick="closeModal()" class="modal-close-btn">אישור סופי</button>
+    </div>
+</div>
+
+<br>
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="images/logo2.png" alt="מתוקים" height="50">
+                <p>בית לאפייה וקונדיטוריה עם מתכונים מתוקים וקלים להכנה.</p>
+            </div>
+
+            <div class="footer-column">
+                <h4>ניווט באתר</h4>
+                <ul>
+                    <li><a href="index.html">דף הבית</a></li>
+                    <li><a href="order.html">יצירת הזמנה</a></li>
+                    <li><a href="about.html">אודות</a></li>
+                    <li><a href="contactUs.html">צור קשר</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>מתכונים בקלות</h4>
+                <ul>
+                    <li><a href="#noLink" class="noLink">עוגת שוקולד</a></li>
+                    <li><a href="#noLink" class="noLink">עוגת תפוזים</a></li>
+                    <li><a href="#noLink" class="noLink">עוגת קפה</a></li>
+                    <li><a href="#noLink" class="noLink">עוגת גבינה קלאסית</a></li>
+                    <li><a href="#noLink" class="noLink">פאי לימון מיוחד</a></li>
+                    <li><a href="applePie.html">פאי תפוחים כפרי</a></li>
+
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>מידע נוסף</h4>
+                <ul>
+                    <li><a href="about.html">קצת עלינו</a></li>
+                    <li><a href="sitemap.html">מפת אתר</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 מתוקים | כל הזכויות שמורות</p>
+        </div>
+    </footer>
+
+</div>
+</body>
+</html>
